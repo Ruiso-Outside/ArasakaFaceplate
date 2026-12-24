@@ -1,6 +1,6 @@
 {
   "name": "arasaka-faceplate",
-  "productName": "Alquimia",
+  "productName": "Conversor",
   "version": "1.0.0",
   "description": "Conversor de arquivos da Central: imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes",
   "private": true,

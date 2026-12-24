@@ -1,8 +1,8 @@
-# Alquimia
+# Conversor
 
 Conversor de arquivos da [Central](https://github.com/Ruiso-Outside/ArasakaCentral). Roda dentro da Central, sem `.exe` e sem enviar nada para a internet.
 
-![Alquimia](docs/images/faceplate.png)
+![Conversor](docs/images/faceplate.png)
 
 | Tipo | Abre | Converte para |
 |---|---|---|

@@ -1,4 +1,4 @@
-// Alquimia · base dos conversores: ler o arquivo de origem, gravar o resultado em pedaços e cancelar no meio.
+// Conversor · base dos conversores: ler o arquivo de origem, gravar o resultado em pedaços e cancelar no meio.
 "use strict";
 (() => {
   const FP = (window.FP = window.FP || {});

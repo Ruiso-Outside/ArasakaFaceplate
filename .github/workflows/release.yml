@@ -21,5 +21,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           zip="dist/piphin-module-conversor-${GITHUB_REF_NAME#v}.zip"
-          gh release create "$GITHUB_REF_NAME" "$zip" --draft --verify-tag --title "Alquimia ${GITHUB_REF_NAME#v}" --notes "Conversor de arquivos da Central: imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes. Instale pela Central."
+          gh release create "$GITHUB_REF_NAME" "$zip" --draft --verify-tag --title "Conversor ${GITHUB_REF_NAME#v}" --notes "Conversor de arquivos da Central: imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes. Instale pela Central."
           gh release edit "$GITHUB_REF_NAME" --draft=false

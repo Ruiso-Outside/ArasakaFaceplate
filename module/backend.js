@@ -1,4 +1,4 @@
-// Alquimia (conversor) como módulo da Central. A conversão acontece na tela (web/), com os codecs do
+// Conversor (conversor) como módulo da Central. A conversão acontece na tela (web/), com os codecs do
 // próprio Chromium, WebGL e bibliotecas em JavaScript: nenhum .exe. Aqui ficam:
 //   - o servidor de arquivos local (127.0.0.1, endereço com token): a tela lê arquivos de vários GB por HTTP com "Range";
 //   - a gravação do resultado em pedaços, num arquivo .parcial que só ganha o nome final quando termina;
@@ -32,7 +32,7 @@ const extOf = (f) => path.extname(String(f)).slice(1).toLowerCase();
 exports.activate = (ctx) => {
   const PREFS = path.join(ctx.dataDir, "prefs.json");
   // quem já convertia arquivos antes da troca de nome continua com a mesma pasta
-  const defaultOut = () => { const old = path.join(userDir("Documents"), "Arasaka Faceplate"); return fs.existsSync(old) ? old : path.join(userDir("Documents"), "Alquimia"); };
+  const defaultOut = () => { const old = path.join(userDir("Documents"), "Arasaka Faceplate"); return fs.existsSync(old) ? old : path.join(userDir("Documents"), "Conversor"); };
   const DEFAULTS = { outMode: "fixed", outDir: defaultOut(), addToLibrary: true, notify: true, options: {}, lastTarget: {} };
   let prefs = { ...DEFAULTS };
   try { prefs = { ...DEFAULTS, ...JSON.parse(fs.readFileSync(PREFS, "utf8")) }; } catch { /* primeira vez */ }
@@ -251,7 +251,7 @@ exports.activate = (ctx) => {
   ctx.handle("openers", (kind) => (ctx.host.openers ? ctx.host.openers(kind) : []));
   ctx.handle("open-in", (id, p) => ctx.host.openIn(id, { path: p }));
 
-  // ---------------------------------------------------------------- tela pronta, "Abrir na Alquimia" e IA
+  // ---------------------------------------------------------------- tela pronta, "Abrir no Conversor" e IA
   let uiReady = false, waiting = [];
   const inbox = [], jobs = new Map();
   ctx.handle("ui-ready", async () => {
@@ -266,7 +266,7 @@ exports.activate = (ctx) => {
   });
   async function ensureUi() {
     if (uiReady) return;
-    const wait = new Promise((ok, no) => { waiting.push(ok); setTimeout(() => no(new Error("A tela da Alquimia não abriu")), 20000); });
+    const wait = new Promise((ok, no) => { waiting.push(ok); setTimeout(() => no(new Error("A tela do Conversor não abriu")), 20000); });
     await ctx.host.focus();
     await wait;
   }
@@ -297,7 +297,7 @@ exports.activate = (ctx) => {
     const slow = new Promise((ok) => { timer = setTimeout(ok, 4.5 * 60000, null); });
     try {
       const r = await Promise.race([result, slow]);
-      return r ? { results: r, skipped: list.skipped || undefined } : "A conversão continua na tela da Alquimia. Pasta de saída: " + (a.output_dir || prefs.outDir);
+      return r ? { results: r, skipped: list.skipped || undefined } : "A conversão continua na tela do Conversor. Pasta de saída: " + (a.output_dir || prefs.outDir);
     } finally { clearTimeout(timer); jobs.delete(id); }
   });
 };

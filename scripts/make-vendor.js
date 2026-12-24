@@ -74,7 +74,7 @@ const noNode = { name: "no-node", setup(b) {
   }
   // licenças de tudo que vai junto
   const pkgs = ["mediabunny", "@mediabunny/mp3-encoder", "@mediabunny/flac-encoder", "@mediabunny/ac3", "gifenc", "utif2", "pako", "libheif-js", "pdfjs-dist", "js-yaml", "fast-xml-parser", "marked", "three", "fflate"];
-  let txt = "Bibliotecas de terceiros usadas na Alquimia\n";
+  let txt = "Bibliotecas de terceiros usadas no Conversor\n";
   for (const p of pkgs) {
     const dir = path.join(NM, p);
     if (!fs.existsSync(dir)) continue;

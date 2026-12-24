@@ -1,4 +1,4 @@
-// Formatos da Alquimia: o que abre e para o que converte. Usado pela tela (FP.formats) e pelo motor (require).
+// Formatos do Conversor: o que abre e para o que converte. Usado pela tela (FP.formats) e pelo motor (require).
 "use strict";
 (function (root) {
   const KINDS = [

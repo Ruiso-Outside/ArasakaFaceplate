@@ -65,7 +65,7 @@ async function main() {
   // ---------------------------------------------------------------- arquivos de exemplo, criados na própria página
   const put = (name, data) => fs.writeFileSync(path.join(samples, name), typeof data === "string" ? data : Buffer.from(data));
   const b64 = async (code) => Buffer.from(await js(`(async () => { const r = await (${code})(); const b = r instanceof Blob ? new Uint8Array(await r.arrayBuffer()) : new Uint8Array(r); let s = ""; for (let i = 0; i < b.length; i += 32768) s += String.fromCharCode(...b.subarray(i, i + 32768)); return btoa(s); })()`), "base64");
-  const CANVAS = `const c = new OffscreenCanvas(640, 400), x = c.getContext("2d"); const g = x.createLinearGradient(0,0,640,400); g.addColorStop(0,"#ff0000"); g.addColorStop(1,"#0040ff"); x.fillStyle = g; x.beginPath(); x.arc(320,200,190,0,7); x.fill(); x.fillStyle = "#fff"; x.font = "60px sans-serif"; x.fillText("Alquimia", 180, 220);`;
+  const CANVAS = `const c = new OffscreenCanvas(640, 400), x = c.getContext("2d"); const g = x.createLinearGradient(0,0,640,400); g.addColorStop(0,"#ff0000"); g.addColorStop(1,"#0040ff"); x.fillStyle = g; x.beginPath(); x.arc(320,200,190,0,7); x.fill(); x.fillStyle = "#fff"; x.font = "60px sans-serif"; x.fillText("Conversor", 180, 220);`;
   for (const t of ["png", "jpg", "webp", "bmp", "tga", "tiff", "ico"]) put("foto." + t, await b64(`async () => { ${CANVAS} return FP.encodeImage(c, "${t}", { quality: 90, background: "#ffffff" }); }`));
   put("anim.gif", await b64(`async () => { const g = await FP.gifWriter(); for (let i = 0; i < 12; i++) { const c = new OffscreenCanvas(160, 120), x = c.getContext("2d"); x.fillStyle = "#101010"; x.fillRect(0,0,160,120); x.fillStyle = "#f00"; x.fillRect(i*10, 40, 40, 40); g.add(c, 80); } return g.finish(); }`));
   put("logo.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path d="M8 2h48l6 6v48l-6 6H8l-6-6V8z" fill="#0a0a0c" stroke="#e3121f" stroke-width="2"/></svg>');
@@ -233,7 +233,7 @@ async function details({ host, js, samples, outDir, convert, put, ToolsServer, v
   check("aparece em Abrir no...", host.openers("image").some((o) => o.id === "conversor"));
   await host.openIn("conversor", { path: path.join(samples, "foto.jpg") });
   await new Promise((r) => setTimeout(r, 500));
-  check("Abrir na Alquimia adiciona o arquivo", await js(`FP.app.S.items.some((i) => i.src.name === "foto.jpg" && i.state === "idle")`));
+  check("Abrir no Conversor adiciona o arquivo", await js(`FP.app.S.items.some((i) => i.src.name === "foto.jpg" && i.state === "idle")`));
   const tools = new ToolsServer({ modules: host, hubVersion: version });
   check("ferramentas da IA registradas", tools.list().map((t) => t.def.name).join() === "conversor_list_formats,conversor_convert_files");
   const call = await tools.call("conversor_convert_files", { paths: [path.join(samples, "foto.png")], to: "mp3" });
