@@ -1,8 +1,8 @@
-# Arasaka Faceplate
+# Conversor
 
-Conversor de arquivos da [Arasaka Central](https://github.com/Ruiso-Outside/ArasakaCentral). Roda dentro da Central, sem `.exe` e sem enviar nada para a internet.
+Conversor de arquivos da [Central](https://github.com/Ruiso-Outside/ArasakaCentral). Roda dentro da Central, sem `.exe` e sem enviar nada para a internet.
 
-![Arasaka Faceplate](docs/images/faceplate.png)
+![Conversor](docs/images/faceplate.png)
 
 | Tipo | Abre | Converte para |
 |---|---|---|
@@ -36,7 +36,7 @@ Ainda não abre: avi, wmv, flv, fontes WOFF2 e modelos com compressão Draco ou 
 npm run module     # dist/piphin-module-conversor-X.Y.Z.zip (só Node, sem instalar nada)
 npm install        # só para os comandos abaixo
 npm run vendor     # monta de novo module/web/vendor
-npm run icon       # desenha o ícone
+# o ícone vem de npm run module-icons, no repositório da Central
 npx electron --disable-gpu-sandbox test/run.js <clone da ArasakaCentral>
 ```
 

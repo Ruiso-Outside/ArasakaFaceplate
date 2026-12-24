@@ -1,4 +1,4 @@
-Bibliotecas de terceiros usadas no Arasaka Faceplate
+Bibliotecas de terceiros usadas na Alquimia
 
 ================================================================================
 mediabunny 1.66.4 · MPL-2.0 · https://www.npmjs.com/package/mediabunny

@@ -1,10 +1,10 @@
 {
   "id": "conversor",
-  "name": "Arasaka Faceplate",
+  "name": "Conversor",
   "description": "Conversor de arquivos: imagens (HEIC, AVIF, SVG, TIFF...), vídeos, áudios, objetos 3D (FBX, GLB, OBJ, STL, 3MF...), PDF, dados, legendas e fontes, com prévia e várias conversões de uma vez. Nada vai para a internet. Roda dentro da Central (cerca de 3 MB).",
   "category": "Criação",
   "icon": "https://raw.githubusercontent.com/Ruiso-Outside/ArasakaFaceplate/main/module/icons/conversor.png",
-  "accent": "#ff0000",
+  "accent": "#2a2fff",
   "source": {
     "type": "github",
     "repo": "Ruiso-Outside/ArasakaFaceplate",

@@ -1,12 +1,12 @@
 {
   "id": "conversor",
-  "name": "Arasaka Faceplate",
+  "name": "Conversor",
   "version": "1.0.0",
   "description": "Conversor de arquivos: imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes, tudo no seu PC.",
   "main": "backend.js",
   "ui": "web/index.html",
   "icon": "icons/conversor.png",
-  "accent": "#ff0000",
+  "accent": "#2a2fff",
   "minHub": "1.8.0",
   "opens": ["image", "video", "audio"],
   "i18nSkip": ".notranslate",
@@ -15,7 +15,7 @@
       "name": "list_formats",
       "title": "Ver os formatos",
       "readOnly": true,
-      "description": "Lista os formatos que o Arasaka Faceplate abre e para quais cada um pode ser convertido (imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes).",
+      "description": "Lista os formatos que o Conversor abre e para quais cada um pode ser convertido (imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes).",
       "input": { "type": "object", "properties": {} }
     },
     {

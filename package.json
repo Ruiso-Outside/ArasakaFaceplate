@@ -1,12 +1,11 @@
 {
   "name": "arasaka-faceplate",
-  "productName": "Arasaka Faceplate",
+  "productName": "Conversor",
   "version": "1.0.0",
-  "description": "Conversor de arquivos da Arasaka Central: imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes",
+  "description": "Conversor de arquivos da Central: imagens, vídeos, áudios, objetos 3D, PDF, dados, legendas e fontes",
   "private": true,
   "scripts": {
     "vendor": "node scripts/make-vendor.js",
-    "icon": "electron scripts/make-icon.js",
     "module": "node scripts/make-module.js"
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-// Arasaka Faceplate · imagens: decodifica (Chromium, HEIC, TIFF, TGA, SVG, animações), redimensiona e codifica.
+// Conversor · imagens: decodifica (Chromium, HEIC, TIFF, TGA, SVG, animações), redimensiona e codifica.
 "use strict";
 (() => {
   const MAX_SIDE = 16384, MAX_AREA = 16384 * 8192;
