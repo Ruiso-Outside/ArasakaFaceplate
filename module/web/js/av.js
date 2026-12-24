@@ -1,4 +1,4 @@
-// Arasaka Faceplate · vídeos e áudios: Mediabunny + WebCodecs (placa de vídeo quando dá). O que já é compatível com o
+// Alquimia · vídeos e áudios: Mediabunny + WebCodecs (placa de vídeo quando dá). O que já é compatível com o
 // formato de saída é copiado sem recodificar (rápido e sem perder qualidade).
 "use strict";
 (() => {

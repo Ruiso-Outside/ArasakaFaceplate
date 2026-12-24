@@ -1,4 +1,4 @@
-// Arasaka Faceplate · tela: lista de arquivos, opções de cada formato, prévia e fila de conversão.
+// Alquimia · tela: lista de arquivos, opções de cada formato, prévia e fila de conversão.
 "use strict";
 (() => {
   const F = FP.formats, $ = (s) => document.querySelector(s);
@@ -300,7 +300,7 @@
       const face = new FontFace("fp-preview-" + it.id, await (await src.blob()).arrayBuffer());
       await face.load();
       document.fonts.add(face);
-      if (still()) host.replaceChildren(h("div", { class: "sample notranslate", style: `font-family:"fp-preview-${it.id}"` }, "AaBbÇç 0123 Arasaka"));
+      if (still()) host.replaceChildren(h("div", { class: "sample notranslate", style: `font-family:"fp-preview-${it.id}"` }, "AaBbÇç 0123 lanterna"));
     } else {
       const t = src.size > 5e6 ? "" : (await src.text()).slice(0, 4000);
       if (still() && t) host.replaceChildren(h("pre", { class: "notranslate" }, t));

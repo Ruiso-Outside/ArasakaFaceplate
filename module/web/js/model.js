@@ -1,4 +1,4 @@
-// Arasaka Faceplate · objetos 3D: abre com o three.js (materiais e texturas ao lado do arquivo) e exporta.
+// Alquimia · objetos 3D: abre com o three.js (materiais e texturas ao lado do arquivo) e exporta.
 // OBJ + MTL e 3MF são escritos aqui; GLB, glTF, STL, PLY e USDZ usam os exportadores do three.js.
 "use strict";
 (() => {
@@ -215,7 +215,7 @@
     const base = src.base.replace(/\s+/g, "_");
     if (tex.size) await job.group(src.base);
 
-    const objParts = [`# Arasaka Faceplate\nmtllib ${base}.mtl\n`];
+    const objParts = [`# Alquimia\nmtllib ${base}.mtl\n`];
     let vo = 1, to = 1, no = 1;
     for (const { name, geometry: g, parts } of list) {
       job.check();
@@ -233,7 +233,7 @@
       await FP.breathe();
     }
     // o nome que o arquivo ganhou de verdade pode ter "(2)": o OBJ aponta para o MTL certo porque ele é gravado antes
-    let mtl = "# Arasaka Faceplate\n";
+    let mtl = "# Alquimia\n";
     const files = new Map();
     for (const [key, { t, name }] of tex) { job.check(); files.set(key, (await job.save(await texturePng(t), "png", name)).name); }
     for (const [m, name] of mats) {
@@ -242,7 +242,7 @@
       if (m.map) mtl += `map_Kd ${files.get(m.map.source || m.map)}\n`;
     }
     const mtlFile = await job.save(mtl, "mtl", base);
-    objParts[0] = `# Arasaka Faceplate\nmtllib ${mtlFile.name}\n`;
+    objParts[0] = `# Alquimia\nmtllib ${mtlFile.name}\n`;
     const main = await job.save(new Blob(objParts), "obj", base);
     job.files = [main, ...job.files.filter((f) => f !== main)];
   }
@@ -278,7 +278,7 @@
     return Fflate.zipSync({
       "[Content_Types].xml": U(xml + '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>'),
       "_rels/.rels": U(xml + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>'),
-      "3D/3dmodel.model": U(xml + `<model unit="millimeter" xml:lang="pt-BR" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"><metadata name="Application">Arasaka Faceplate</metadata><resources><basematerials id="1">${colors.join("")}</basematerials>${objects}</resources><build>${items}</build></model>`),
+      "3D/3dmodel.model": U(xml + `<model unit="millimeter" xml:lang="pt-BR" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"><metadata name="Application">Alquimia</metadata><resources><basematerials id="1">${colors.join("")}</basematerials>${objects}</resources><build>${items}</build></model>`),
     }, { level: 6 });
   }
 

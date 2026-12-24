@@ -1,4 +1,4 @@
-// Arasaka Faceplate · PDF, dados (JSON, CSV, YAML, XML, Markdown), legendas e fontes.
+// Alquimia · PDF, dados (JSON, CSV, YAML, XML, Markdown), legendas e fontes.
 "use strict";
 (() => {
   // ---------------------------------------------------------------- PDF -> imagens ou texto

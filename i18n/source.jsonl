@@ -25,7 +25,7 @@
 {"pt":"A imagem é grande demais para este PC converter","en":"The image is too large for this PC to convert","es":"La imagen es demasiado grande para convertirla en esta PC"}
 {"pt":"A legenda ficou de fora","en":"The subtitle was left out","es":"El subtítulo quedó fuera"}
 {"pt":"A placa de vídeo não conseguiu desenhar o modelo","en":"The graphics card couldn't draw the model","es":"La tarjeta gráfica no pudo dibujar el modelo"}
-{"pt":"A tela do Arasaka Faceplate não abriu","en":"The Arasaka Faceplate screen didn't open","es":"La pantalla de Arasaka Faceplate no se abrió"}
+{"pt":"A tela da Alquimia não abriu","en":"The Alquimia screen didn't open","es":"La pantalla de Alquimia no se abrió"}
 {"pt":"A tela do conversor foi recarregada","en":"The converter screen was reloaded","es":"La pantalla del conversor se recargó"}
 {"pt":"Abre","en":"Opens","es":"Abre"}
 {"pt":"Abrir a pasta de saída","en":"Open the output folder","es":"Abrir la carpeta de salida"}
@@ -41,7 +41,7 @@
 {"pt":"Arquivos e pastas","en":"Files and folders","es":"Archivos y carpetas"}
 {"pt":"Arquivos para converter","en":"Files to convert","es":"Archivos para convertir"}
 {"pt":"Arquivos soltos na tela com o mouse sempre vão para esta pasta.","en":"Files dropped here with the mouse always go to this folder.","es":"Los archivos soltados con el mouse siempre van a esta carpeta."}
-{"pt":"Atualize a Arasaka Central para usar a Mídia","en":"Update Arasaka Central to use Media","es":"Actualiza Arasaka Central para usar Medios"}
+{"pt":"Atualize a Central para usar a Mídia","en":"Update Central to use Media","es":"Actualiza Central para usar Medios"}
 {"pt":"Áudios","en":"Audio","es":"Audios"}
 {"pt":"Automática","en":"Automatic","es":"Automática"}
 {"pt":"Automática: quando dá, só troca o formato sem recodificar. É rápido e não perde qualidade.","en":"Automatic: when possible, only the container changes, without re-encoding. It's fast and lossless.","es":"Automática: cuando se puede, solo cambia el formato sin recodificar. Es rápido y no pierde calidad."}
@@ -126,7 +126,7 @@
 {"pt":"O fim do corte precisa ficar depois do início","en":"The end of the cut must come after its start","es":"El fin del corte debe quedar después del inicio"}
 {"pt":"O formato {0} não aceita o codec escolhido","en":"The {0} format doesn't accept the chosen codec","es":"El formato {0} no acepta el códec elegido"}
 {"pt":"O início do corte fica depois do fim do arquivo","en":"The cut starts after the end of the file","es":"El inicio del corte queda después del fin del archivo"}
-{"pt":"O que o Faceplate abre e para o que converte. Tudo acontece no seu PC: nenhum arquivo vai para a internet.","en":"What Faceplate opens and what it converts to. Everything happens on your PC: no file goes to the internet.","es":"Qué abre Faceplate y a qué convierte. Todo ocurre en tu PC: ningún archivo va a internet."}
+{"pt":"O que a Alquimia abre e para o que converte. Tudo acontece no seu PC: nenhum arquivo vai para a internet.","en":"What Alquimia opens and what it converts to. Everything happens on your PC: no file goes to the internet.","es":"Qué abre Alquimia y a qué convierte. Todo ocurre en tu PC: ningún archivo va a internet."}
 {"pt":"Objetos 3D","en":"3D objects","es":"Objetos 3D"}
 {"pt":"Onde salvar","en":"Where to save","es":"Dónde guardar"}
 {"pt":"Onde salvar os arquivos convertidos","en":"Where to save the converted files","es":"Dónde guardar los archivos convertidos"}
